@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "512459340354",
+    "project_id": "splitsy-5242c",
+    "storage_bucket": "splitsy-5242c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512459340354:android:7af4525a179e3735f2cbdb",
+        "android_client_info": {
+          "package_name": "com.app.splitsy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcvtDV2vwNIzFnGHRZvVUwNqLzejBqsfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
